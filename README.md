@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1496-lucky-numbers-in-a-matrix](https://github.com/Arshiyakhias/Leetcode/tree/master/1496-lucky-numbers-in-a-matrix) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Arshiyakhias/Leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1732-find-the-highest-altitude](https://github.com/Arshiyakhias/Leetcode/tree/master/1732-find-the-highest-altitude) |
+| [1743-restore-the-array-from-adjacent-pairs](https://github.com/Arshiyakhias/Leetcode/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/Arshiyakhias/Leetcode/tree/master/1748-sum-of-unique-elements) |
 | [1762-buildings-with-an-ocean-view](https://github.com/Arshiyakhias/Leetcode/tree/master/1762-buildings-with-an-ocean-view) |
 | [1817-finding-the-users-active-minutes](https://github.com/Arshiyakhias/Leetcode/tree/master/1817-finding-the-users-active-minutes) |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1506-find-root-of-n-ary-tree](https://github.com/Arshiyakhias/Leetcode/tree/master/1506-find-root-of-n-ary-tree) |
 | [1526-html-entity-parser](https://github.com/Arshiyakhias/Leetcode/tree/master/1526-html-entity-parser) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Arshiyakhias/Leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
+| [1743-restore-the-array-from-adjacent-pairs](https://github.com/Arshiyakhias/Leetcode/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/Arshiyakhias/Leetcode/tree/master/1748-sum-of-unique-elements) |
 | [1817-finding-the-users-active-minutes](https://github.com/Arshiyakhias/Leetcode/tree/master/1817-finding-the-users-active-minutes) |
 | [1836-remove-duplicates-from-an-unsorted-linked-list](https://github.com/Arshiyakhias/Leetcode/tree/master/1836-remove-duplicates-from-an-unsorted-linked-list) |
@@ -712,6 +714,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1498-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/Arshiyakhias/Leetcode/tree/master/1498-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree) |
 | [1506-find-root-of-n-ary-tree](https://github.com/Arshiyakhias/Leetcode/tree/master/1506-find-root-of-n-ary-tree) |
 | [1544-count-good-nodes-in-binary-tree](https://github.com/Arshiyakhias/Leetcode/tree/master/1544-count-good-nodes-in-binary-tree) |
+| [1743-restore-the-array-from-adjacent-pairs](https://github.com/Arshiyakhias/Leetcode/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Arshiyakhias/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [1973-count-nodes-equal-to-sum-of-descendants](https://github.com/Arshiyakhias/Leetcode/tree/master/1973-count-nodes-equal-to-sum-of-descendants) |
 | [2347-count-nodes-equal-to-average-of-subtree](https://github.com/Arshiyakhias/Leetcode/tree/master/2347-count-nodes-equal-to-average-of-subtree) |
