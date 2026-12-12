@@ -922,6 +922,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2020-number-of-accounts-that-did-not-stream](https://github.com/Arshiyakhias/Leetcode/tree/master/2020-number-of-accounts-that-did-not-stream) |
 | [2026-low-quality-problems](https://github.com/Arshiyakhias/Leetcode/tree/master/2026-low-quality-problems) |
 | [2041-accepted-candidates-from-the-interviews](https://github.com/Arshiyakhias/Leetcode/tree/master/2041-accepted-candidates-from-the-interviews) |
+| [2051-the-category-of-each-member-in-the-store](https://github.com/Arshiyakhias/Leetcode/tree/master/2051-the-category-of-each-member-in-the-store) |
 | [2066-account-balance](https://github.com/Arshiyakhias/Leetcode/tree/master/2066-account-balance) |
 | [2082-the-number-of-rich-customers](https://github.com/Arshiyakhias/Leetcode/tree/master/2082-the-number-of-rich-customers) |
 | [2110-employees-with-missing-information](https://github.com/Arshiyakhias/Leetcode/tree/master/2110-employees-with-missing-information) |
