@@ -16,7 +16,7 @@ class Solution {
         for(int i=0;i<nums.length;i++) {
             right=Math.max(nums[i],right);
         }
-        System.out.println(right);
+ 
         while(left<=right){
             int mid=left+((right-left)/2);
             Boolean flag=find(nums,threshold, mid);
